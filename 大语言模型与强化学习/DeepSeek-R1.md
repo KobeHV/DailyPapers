@@ -7,7 +7,7 @@ venue: "Nature"
 tags: [reinforcement-learning, reasoning-models, grpo, verifiable-rewards, distillation]
 source_version: "arXiv:2501.12948v2"
 arxiv_html: "https://arxiv.org/html/2501.12948v2"
-zotero_collection: '_待整理'
+zotero_collection: "大语言模型与强化学习"
 image_source: local
 created: 2026-11-30
 ---
@@ -45,7 +45,7 @@ $$
 R_{\rm rule}=R_{\rm acc}+R_{\rm format}.
 $$
 
-$R_{\rm acc}$ 是最终答案验证得分，$R_{\rm format}$ 是输出结构得分，$R_{\rm rule}$ 是相加得到的训练回报。两项等权。即使中间过程有错，只要验证器接受最后的答案，准确性奖励仍可为正。
+$R_{\rm acc}$ 是最终答案验证得分， $R_{\rm format}$ 是输出结构得分， $R_{\rm rule}$ 是相加得到的训练回报。两项等权。即使中间过程有错，只要验证器接受最后的答案，准确性奖励仍可为正。
 
 **[[GRPO|组内标准化优势]]（式 3）**
 
@@ -53,7 +53,7 @@ $$
 A_i=\frac{r_i-\operatorname{mean}(r_{1:G})}{\operatorname{std}(r_{1:G})}.
 $$
 
-$r_i$ 是同一道题第 $i$ 条候选的奖励，$G$ 是候选数量，$A_i$ 是相对组内的优势。优势基线来自同题样本，省去一个单独训练的价值模型。只看策略梯度的优势项，当一组候选的奖励相同，组内无法提供优劣信号。公开公式未展开零方差的实现处理。
+$r_i$ 是同一道题第 $i$ 条候选的奖励， $G$ 是候选数量， $A_i$ 是相对组内的优势。优势基线来自同题样本，省去一个单独训练的价值模型。只看策略梯度的优势项，当一组候选的奖励相同，组内无法提供优劣信号。公开公式未展开零方差的实现处理。
 
 **[[GRPO|裁剪策略目标与参考策略约束]]（式 1–2 的紧凑写法）**
 
@@ -68,7 +68,7 @@ J(\theta) &= \mathbb E_{q,o_{1:G}\sim\pi_{\rm old}(\cdot\mid q)}
 \end{aligned}
 $$
 
-$q$ 来自训练题目分布，$o_i$ 是候选输出，$\pi_\theta$ 是正在更新的策略，$\pi_{\rm old}$ 生成本批样本，$\pi_{\rm ref}$ 是用于正则化的参考策略。$\rho_i$ 是新旧策略概率比，$\varepsilon$ 控制裁剪区间，$\beta$ 控制 KL 惩罚权重。裁剪限制样本带来的过激更新，KL 项约束策略相对于参考模型的偏离。这里保留原文紧凑符号，避免把它等同于训练框架的逐 token 实现细节。[§2.1](https://arxiv.org/html/2501.12948v2#S2.SS1)
+$q$ 来自训练题目分布， $o_i$ 是候选输出， $\pi_\theta$ 是正在更新的策略， $\pi_{\rm old}$ 生成本批样本， $\pi_{\rm ref}$ 是用于正则化的参考策略。 $\rho_i$ 是新旧策略概率比， $\varepsilon$ 控制裁剪区间， $\beta$ 控制 KL 惩罚权重。裁剪限制样本带来的过激更新，KL 项约束策略相对于参考模型的偏离。这里保留原文紧凑符号，避免把它等同于训练框架的逐 token 实现细节。[§2.1](https://arxiv.org/html/2501.12948v2#S2.SS1)
 
 ### R1：用四个阶段兼顾解题与可用性
 

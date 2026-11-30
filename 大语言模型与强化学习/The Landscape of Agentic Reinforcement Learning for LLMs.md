@@ -7,7 +7,7 @@ venue: TMLR
 tags: [agentic-rl, llm-agents, pomdp, credit-assignment, survey]
 arxiv: "2509.02547v5"
 image_source: local
-zotero_collection: _待整理
+zotero_collection: "大语言模型与强化学习"
 created: 2026-11-30
 ---
 
@@ -43,7 +43,7 @@ $$
 s_{t+1}\sim P(\,\cdot\mid s_t,a_t).
 $$
 
-$s_t$ 是环境完整状态，$a_t$ 是模型当前动作，$P$ 是受动作影响的转移核。模型直接获得的是观测 $o_t$。实际系统常用历史 $h_t=(o_0,a_0,\ldots,o_t)$ 或压缩记忆作为策略的输入。文本推理、查询、工具调用和停止都可以构成策略动作。 [综述 §2.2–2.4](https://arxiv.org/html/2509.02547v5#S2.SS2)
+$s_t$ 是环境完整状态， $a_t$ 是模型当前动作， $P$ 是受动作影响的转移核。模型直接获得的是观测 $o_t$。实际系统常用历史 $h_t=(o_0,a_0,\ldots,o_t)$ 或压缩记忆作为策略的输入。文本推理、查询、工具调用和停止都可以构成策略动作。 [综述 §2.2–2.4](https://arxiv.org/html/2509.02547v5#S2.SS2)
 
 **[[信用分配|轨迹折扣回报]]（式 11）**
 
@@ -53,7 +53,7 @@ J_{\mathrm{agent}}(\theta)
   \left[\sum_{t=0}^{T-1}\gamma^t R_{\mathrm{agent}}(s_t,a_t)\right].
 $$
 
-$\pi_\theta$ 是参数化策略，$\tau$ 是策略与环境共同产生的一条轨迹，$T$ 是该轨迹的长度，$\gamma$ 是折扣因子，$R_{\mathrm{agent}}$ 是任务的奖励。只在终局打分时，同一成功轨迹中的有效查询、冗余查询和最终回答都伴随同一个终局信号。过程奖励可以补充局部信息，其判分规则也可能把模型引向重复调用等容易得分的行为。 [综述 §2.5–2.6](https://arxiv.org/html/2509.02547v5#S2.SS5)
+$\pi_\theta$ 是参数化策略， $\tau$ 是策略与环境共同产生的一条轨迹， $T$ 是该轨迹的长度， $\gamma$ 是折扣因子， $R_{\mathrm{agent}}$ 是任务的奖励。只在终局打分时，同一成功轨迹中的有效查询、冗余查询和最终回答都伴随同一个终局信号。过程奖励可以补充局部信息，其判分规则也可能把模型引向重复调用等容易得分的行为。 [综述 §2.5–2.6](https://arxiv.org/html/2509.02547v5#S2.SS5)
 
 ![原文图 3：智能体、环境和强化学习闭环](Agentic-RL-assets/fig-03.jpg)
 
