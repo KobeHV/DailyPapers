@@ -63,7 +63,7 @@ $$
 u_i = \frac{\pi_{\rm ref}(o_i\mid q)}{\pi_\theta(o_i\mid q)},\\
 J(\theta) &= \mathbb E_{q,o_{1:G}\sim\pi_{\rm old}(\cdot\mid q)}
 \left[\frac{1}{G}\sum_{i=1}^G
-\left(\min\left\{\rho_i A_i,\mathrm{clip}(\rho_i,1-\varepsilon,1+\varepsilon)A_i\right\}
+\left(\min\left\lbrace\rho_i A_i,\mathrm{clip}(\rho_i,1-\varepsilon,1+\varepsilon)A_i\right\rbrace
 -\beta(u_i-\log u_i-1)\right)\right].
 \end{aligned}
 $$
