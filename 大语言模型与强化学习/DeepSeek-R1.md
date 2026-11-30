@@ -50,7 +50,7 @@ $R_{\rm acc}$ 是最终答案验证得分， $R_{\rm format}$ 是输出结构得
 **[[GRPO|组内标准化优势]]（式 3）**
 
 $$
-A_i=\frac{r_i-\operatorname{mean}(r_{1:G})}{\operatorname{std}(r_{1:G})}.
+A_i=\frac{r_i-\mathrm{mean}(r_{1:G})}{\mathrm{std}(r_{1:G})}.
 $$
 
 $r_i$ 是同一道题第 $i$ 条候选的奖励， $G$ 是候选数量， $A_i$ 是相对组内的优势。优势基线来自同题样本，省去一个单独训练的价值模型。只看策略梯度的优势项，当一组候选的奖励相同，组内无法提供优劣信号。公开公式未展开零方差的实现处理。
@@ -63,7 +63,7 @@ $$
 u_i = \frac{\pi_{\rm ref}(o_i\mid q)}{\pi_\theta(o_i\mid q)},\\
 J(\theta) &= \mathbb E_{q,o_{1:G}\sim\pi_{\rm old}(\cdot\mid q)}
 \left[\frac{1}{G}\sum_{i=1}^G
-\left(\min\left\{\rho_i A_i,\operatorname{clip}(\rho_i,1-\varepsilon,1+\varepsilon)A_i\right\}
+\left(\min\left\{\rho_i A_i,\mathrm{clip}(\rho_i,1-\varepsilon,1+\varepsilon)A_i\right\}
 -\beta(u_i-\log u_i-1)\right)\right].
 \end{aligned}
 $$
