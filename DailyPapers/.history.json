@@ -65,6 +65,11 @@
     "date": "2026-12-02"
   },
   {
+    "id": "2610.09943",
+    "date": "2026-12-02",
+    "title": "Many Ways to Succeed: Diversity-Driven RL Fine-Tuning for VLA Generalization"
+  },
+  {
     "id": "2610.22471",
     "title": "Has GPT-6-Astra Achieved Embodied Intelligence?",
     "date": "2026-12-02"
@@ -95,8 +100,53 @@
     "date": "2026-12-02"
   },
   {
+    "id": "2611.38435",
+    "date": "2026-12-02",
+    "title": "ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies"
+  },
+  {
     "id": "2611.38444",
     "title": "Mining and Simulating Engineer Workflows for Agentic CAD Modeling",
     "date": "2026-12-02"
+  },
+  {
+    "id": "2611.38471",
+    "date": "2026-12-02",
+    "title": "Tiny Dreamer: Lightweight World Models for RGB UAV Control"
+  },
+  {
+    "id": "2611.39423",
+    "date": "2026-12-02",
+    "title": "Online World-Model-Boosted Planning for Multi-Agent Quadruped Soccer"
+  },
+  {
+    "id": "2611.39553",
+    "date": "2026-12-02",
+    "title": "AWAM-0: Agentic World Action Model for Embodied Intelligence"
+  },
+  {
+    "id": "2611.39651",
+    "date": "2026-12-02",
+    "title": "DFM-WAM: Discrete Flow Matching World-Action Models from Pretraining to Post-Training"
+  },
+  {
+    "id": "2611.39685",
+    "date": "2026-12-02",
+    "title": "Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models"
+  },
+  {
+    "id": "2611.40705",
+    "date": "2026-12-02",
+    "title": "VLA³: Towards Native Spatial Super-Sensing in Vision Language Action Model"
+  },
+  {
+    "id": "2611.41252",
+    "date": "2026-12-02",
+    "title": "ReCal-VLA: Sample-Efficient VLA Reinforcement Learning via Replay-Calibrated World-Model Mixing"
+  },
+  {
+    "id": "2611.41797",
+    "date": "2026-12-02",
+    "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling"
   }
 ]
