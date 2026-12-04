@@ -148,5 +148,55 @@
     "id": "2611.41797",
     "date": "2026-12-02",
     "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling"
+  },
+  {
+    "id": "2612.03290",
+    "date": "2026-12-04",
+    "title": "MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation"
+  },
+  {
+    "id": "2612.03293",
+    "date": "2026-12-04",
+    "title": "RCVA: Reality-Consistent Visual Augmentation for Trajectory-Compatible Task Transfer and Instruction Grounding in VLA Models"
+  },
+  {
+    "id": "2612.03299",
+    "date": "2026-12-04",
+    "title": "Merging RLVR-Trained Experts via Policy-Shift-Guided Spectral Alignment"
+  },
+  {
+    "id": "2612.03325",
+    "date": "2026-12-04",
+    "title": "Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models"
+  },
+  {
+    "id": "2612.03366",
+    "date": "2026-12-04",
+    "title": "RACE: Rule-evolving Agentic Context Engineering"
+  },
+  {
+    "id": "2612.03667",
+    "date": "2026-12-04",
+    "title": "WARM-T: A Whole Arm Teleoperation Framework for Dexterous Manipulation and Robot Learning"
+  },
+  {
+    "id": "2612.03747",
+    "date": "2026-12-04",
+    "title": "What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid"
+  },
+  {
+    "id": "2612.04116",
+    "date": "2026-12-04",
+    "title": "JudgeJEPA: Outcome-Aware Latent World Modeling via Group-Relative Feedback"
+  },
+  {
+    "id": "2612.04162",
+    "date": "2026-12-04",
+    "title": "DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale"
+  },
+  {
+    "id": "2612.04357",
+    "date": "2026-12-04",
+    "title": "Grounded Policy Learning for Computer Use Agents"
   }
 ]
