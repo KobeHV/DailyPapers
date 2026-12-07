@@ -198,5 +198,55 @@
     "id": "2612.04357",
     "date": "2026-12-04",
     "title": "Grounded Policy Learning for Computer Use Agents"
+  },
+  {
+    "id": "2612.07016",
+    "date": "2026-12-07",
+    "title": "EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model"
+  },
+  {
+    "id": "2612.07033",
+    "date": "2026-12-07",
+    "title": "Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models"
+  },
+  {
+    "id": "2612.07066",
+    "date": "2026-12-07",
+    "title": "PaRe: Pareto Frontier Snapshot-Based Resampling for Efficient Agent RL"
+  },
+  {
+    "id": "2612.07110",
+    "date": "2026-12-07",
+    "title": "Critical Batch Size for LLM Policy Optimization"
+  },
+  {
+    "id": "2612.07222",
+    "date": "2026-12-07",
+    "title": "STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning"
+  },
+  {
+    "id": "2612.07435",
+    "date": "2026-12-07",
+    "title": "AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction"
+  },
+  {
+    "id": "2612.07450",
+    "date": "2026-12-07",
+    "title": "AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models"
+  },
+  {
+    "id": "2612.07676",
+    "date": "2026-12-07",
+    "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits"
+  },
+  {
+    "id": "2612.07779",
+    "date": "2026-12-07",
+    "title": "Invariance Is Not Enough: Action-Grounding for Distractor-Robust Planning with JEPA World Models"
+  },
+  {
+    "id": "2612.07985",
+    "date": "2026-12-07",
+    "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation"
   }
 ]
