@@ -248,5 +248,55 @@
     "id": "2612.07985",
     "date": "2026-12-07",
     "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation"
+  },
+  {
+    "id": "2612.11277",
+    "date": "2026-12-09",
+    "title": "AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence"
+  },
+  {
+    "id": "2612.11363",
+    "date": "2026-12-09",
+    "title": "Successful Trajectories Are Not Enough: Understanding Model-Dependent RL in Compositional Reasoning"
+  },
+  {
+    "id": "2612.11498",
+    "date": "2026-12-09",
+    "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World"
+  },
+  {
+    "id": "2612.11606",
+    "date": "2026-12-09",
+    "title": "Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models"
+  },
+  {
+    "id": "2612.11656",
+    "date": "2026-12-09",
+    "title": "UniWAVE: Unifying World as Video for Embodied Intelligence"
+  },
+  {
+    "id": "2612.11705",
+    "date": "2026-12-09",
+    "title": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model"
+  },
+  {
+    "id": "2612.11964",
+    "date": "2026-12-09",
+    "title": "PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models"
+  },
+  {
+    "id": "2612.12289",
+    "date": "2026-12-09",
+    "title": "AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing"
+  },
+  {
+    "id": "2612.12304",
+    "date": "2026-12-09",
+    "title": "Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models"
+  },
+  {
+    "id": "2612.12367",
+    "date": "2026-12-09",
+    "title": "MaxSail: Navigating the Sea of Web Information with Agentic Search"
   }
 ]
