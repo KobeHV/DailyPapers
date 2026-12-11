@@ -298,5 +298,55 @@
     "id": "2612.12367",
     "date": "2026-12-09",
     "title": "MaxSail: Navigating the Sea of Web Information with Agentic Search"
+  },
+  {
+    "id": "2612.14599",
+    "date": "2026-12-11",
+    "title": "GeoAct: Explicit Geometric Action Decoding for Vision-Language-Action Models"
+  },
+  {
+    "id": "2612.14682",
+    "date": "2026-12-11",
+    "title": "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners"
+  },
+  {
+    "id": "2612.14743",
+    "date": "2026-12-11",
+    "title": "Clasp: Communication-Layer Address-Stable Pooling for Colocated RL Post-Training"
+  },
+  {
+    "id": "2612.14864",
+    "date": "2026-12-11",
+    "title": "Recursive Self-Improvement of Large Language Models: A Meta-Analysis"
+  },
+  {
+    "id": "2612.15199",
+    "date": "2026-12-11",
+    "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding"
+  },
+  {
+    "id": "2612.15249",
+    "date": "2026-12-11",
+    "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses"
+  },
+  {
+    "id": "2612.15351",
+    "date": "2026-12-11",
+    "title": "Efficient Real-World RL Post-Training in OOD Environments"
+  },
+  {
+    "id": "2612.15369",
+    "date": "2026-12-11",
+    "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups"
+  },
+  {
+    "id": "2612.15470",
+    "date": "2026-12-11",
+    "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use"
+  },
+  {
+    "id": "2612.15479",
+    "date": "2026-12-11",
+    "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring"
   }
 ]
