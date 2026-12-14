@@ -348,5 +348,55 @@
     "id": "2612.15479",
     "date": "2026-12-11",
     "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring"
+  },
+  {
+    "id": "2612.18022",
+    "date": "2026-12-14",
+    "title": "Budget-Distribution Reinforcement Learning (BDRL)"
+  },
+  {
+    "id": "2612.18043",
+    "date": "2026-12-14",
+    "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice"
+  },
+  {
+    "id": "2612.18079",
+    "date": "2026-12-14",
+    "title": "A Generalist via Latent Actions for Real-World Robot Manipulation"
+  },
+  {
+    "id": "2612.18128",
+    "date": "2026-12-14",
+    "title": "VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents"
+  },
+  {
+    "id": "2612.18226",
+    "date": "2026-12-14",
+    "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information"
+  },
+  {
+    "id": "2612.18668",
+    "date": "2026-12-14",
+    "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot"
+  },
+  {
+    "id": "2612.18769",
+    "date": "2026-12-14",
+    "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement"
+  },
+  {
+    "id": "2612.18985",
+    "date": "2026-12-14",
+    "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform"
+  },
+  {
+    "id": "2612.19032",
+    "date": "2026-12-14",
+    "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation"
+  },
+  {
+    "id": "2612.19034",
+    "date": "2026-12-14",
+    "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation"
   }
 ]
