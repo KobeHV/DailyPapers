@@ -11,8 +11,8 @@ created: 2026-12-21
 
 # SkillOpt: Executive Strategy for Self-Evolving Agent Skills
 
-作者 / 机构：Yang, Yifan, Gong, Ziyang, Huang, Weiquan, Yang, Qihao, Zhou, Ziwei, Huang, Zisu, Li, Yan, Gao, Xuemei, Dai, Qi, Liu, Bei, Qiu, Kai, Yang, Yuqing, Chen, Dongdong, Yang, Xue, Luo, Chong，机构未单独核实。  
-发表时间 / 会议：2026 年，arXiv 预印本。  
+作者 / 机构：Yifan Yang, Ziyang Gong, Weiquan Huang, Qihao Yang, Ziwei Zhou, Zisu Huang, Yan Li, Xuemei Gao, Qi Dai, Bei Liu, Kai Qiu, Yuqing Yang, Dongdong Chen, Xue Yang, Chong Luo，Microsoft、上海交通大学、同济大学、复旦大学。  
+发表时间 / 会议：arXiv 预印本，记录日期 2026-05-22。  
 论文 / 代码链接：[论文](https://arxiv.org/abs/2605.23904) · [HTML](https://arxiv.org/html/2605.23904)
 
 ## 0. 速览

@@ -11,8 +11,8 @@ created: 2026-12-21
 
 # Harness^2: Recursive Agent Harnessing for an Open World
 
-作者 / 机构：Ruiyao Xu, Yanfei Chen, Zhongying CuiZhu, Bhavana Dalvi Mishra, Yifei Ming, Han Yu, Rujun Han, Chen-Yu Lee, Tomas Pfister，机构未单独核实。  
-发表时间 / 会议：2026 年，arXiv 预印本。  
+作者 / 机构：Ruiyao Xu, Yanfei Chen, Zhongying CuiZhu, Bhavana Dalvi Mishra, Yifei Ming, Han Yu, Rujun Han, Chen-Yu Lee, Tomas Pfister，Google Cloud AI Research、Northwestern University 等。  
+发表时间 / 会议：arXiv 预印本，记录日期 2026-10-09。  
 论文 / 代码链接：[论文](https://arxiv.org/abs/2610.14224) · [HTML](https://arxiv.org/html/2610.14224)
 
 ## 0. 速览

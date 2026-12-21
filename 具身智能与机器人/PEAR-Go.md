@@ -11,8 +11,8 @@ created: 2026-12-21
 
 # PEAR-Go: Learning to Use Robots Efficiently
 
-作者 / 机构：Zigeng Chen, Zhenxiong Tan, Ruonan Yu, Xinchao Wang，机构未单独核实。  
-发表时间 / 会议：2026 年，arXiv 预印本。  
+作者 / 机构：Zigeng Chen, Zhenxiong Tan, Ruonan Yu, Xinchao Wang，新加坡国立大学。  
+发表时间 / 会议：arXiv 预印本，记录日期 2026-12-17。  
 论文 / 代码链接：[论文](https://arxiv.org/abs/2612.29072) · [HTML](https://arxiv.org/html/2612.29072)
 
 ## 0. 速览

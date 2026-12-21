@@ -11,8 +11,8 @@ created: 2026-12-21
 
 # ArcheOne-3D: Grounding Any 3D Object in the Wild
 
-作者 / 机构：Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan, Xin Zhou, Xianjin Wu, Yiran Guan, Xiang Bai，机构未单独核实。  
-发表时间 / 会议：2026 年，arXiv 预印本。  
+作者 / 机构：Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan, Xin Zhou, Xianjin Wu, Yiran Guan, Xiang Bai，华中科技大学、ArcheOne AI。  
+发表时间 / 会议：arXiv 预印本，记录日期 2026-12-11。  
 论文 / 代码链接：[论文](https://arxiv.org/abs/2612.19038) · [HTML](https://arxiv.org/html/2612.19038)
 
 ## 0. 速览
