@@ -398,5 +398,55 @@
     "id": "2612.19034",
     "date": "2026-12-14",
     "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation"
+  },
+  {
+    "id": "2612.29072",
+    "date": "2026-12-21",
+    "title": "PEAR-Go: Learning to Use Robots Efficiently"
+  },
+  {
+    "id": "2612.19038",
+    "date": "2026-12-21",
+    "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild"
+  },
+  {
+    "id": "2612.22951",
+    "date": "2026-12-21",
+    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go"
+  },
+  {
+    "id": "2610.14224",
+    "date": "2026-12-21",
+    "title": "Harness^2: Recursive Agent Harnessing for an Open World"
+  },
+  {
+    "id": "2605.23904",
+    "date": "2026-12-21",
+    "title": "SkillOpt: Executive Strategy for Self-Evolving Agent Skills"
+  },
+  {
+    "id": "2607.26056",
+    "date": "2026-12-21",
+    "title": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models"
+  },
+  {
+    "id": "2612.26709",
+    "date": "2026-12-21",
+    "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World"
+  },
+  {
+    "id": "2610.11287",
+    "date": "2026-12-21",
+    "title": "REMORY: Learning Residual Memory for Context Compaction"
+  },
+  {
+    "id": "2612.24780",
+    "date": "2026-12-21",
+    "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything"
+  },
+  {
+    "id": "2608.15436",
+    "date": "2026-12-21",
+    "title": "OTel: Building Domain-Specialized Telecom LLM Foundations for Intelligent Networks"
   }
 ]
