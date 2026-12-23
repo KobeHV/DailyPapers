@@ -498,5 +498,55 @@
     "id": "2612.35016",
     "title": "A Unified Perspective on Cooperative Multi-Agent Reinforcement Learning",
     "date": "2026-12-23"
+  },
+  {
+    "id": "2612.37736",
+    "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.37085",
+    "title": "ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.36440",
+    "title": "PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.36710",
+    "title": "Generalizable Hip Exoskeleton Control for Community Ambulation via Sim-to-real Reinforcement Learning and Online Optimization",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.36783",
+    "title": "World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.37225",
+    "title": "Agentic Robotic Ultrasound with an LLM Coding Agent",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.37570",
+    "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.36557",
+    "title": "Not All Rollouts Teach: Contrast and Consensus in Online RL for Video World Models",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.36829",
+    "title": "Generate Multiple Actions, Execute One: Experience-Guided Action Selection for LLM Agent Reinforcement Learning",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.36549",
+    "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
+    "date": "2026-12-23"
   }
 ]
