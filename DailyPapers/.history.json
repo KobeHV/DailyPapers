@@ -448,5 +448,55 @@
     "id": "2608.15436",
     "date": "2026-12-21",
     "title": "OTel: Building Domain-Specialized Telecom LLM Foundations for Intelligent Networks"
+  },
+  {
+    "id": "2612.35514",
+    "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.35193",
+    "title": "DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.35449",
+    "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.35350",
+    "title": "Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.34418",
+    "title": "QH Align: Pre-Adaptation Selection of Vision Language Action Models via First-Step Noise-Representation Alignment",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.34831",
+    "title": "RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.35149",
+    "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.34804",
+    "title": "ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.35332",
+    "title": "Language-Reasoning JEPA: A Latent World Model for Planning over Language",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.35016",
+    "title": "A Unified Perspective on Cooperative Multi-Agent Reinforcement Learning",
+    "date": "2026-12-23"
   }
 ]
