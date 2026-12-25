@@ -548,5 +548,55 @@
     "id": "2612.36549",
     "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
     "date": "2026-12-23"
+  },
+  {
+    "id": "2612.35592",
+    "title": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "2609.32634",
+    "title": "PF-RL: Progress Field Reinforcement Learning via Goal-Conditioned Value Geometry for Vision-Language-Action Models",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "2602.10098",
+    "title": "VLA-JEPA: Enhancing Vision-Language-Action Model with Latent World Model",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "2612.38396",
+    "title": "Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "2612.38679",
+    "title": "Agent-Guided Reinforcement Learning for Robot Policy Improvement",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "2610.23334",
+    "title": "LAW: Unifying Language, Action, and World Modeling for Agentic Physical Intelligence",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "2605.10923",
+    "title": "Dynamic Skill Lifecycle Management for Agentic Reinforcement Learning",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "2605.08756",
+    "title": "AHD Agent: Agentic Reinforcement Learning for Automatic Heuristic Design",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "2605.13217",
+    "title": "GAGPO: Generalized Advantage Grouped Policy Optimization",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "2606.05800",
+    "title": "SALT: When More Rollouts Don't Help in Group-Based Policy Optimization and How to Make Them Matter",
+    "date": "2026-12-25"
   }
 ]
